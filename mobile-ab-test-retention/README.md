@@ -1,5 +1,7 @@
 # Does moving a gate hurt retention? A/B test readout (90,188 players)
 
+![Python](https://img.shields.io/badge/Python-SciPy%20%7C%20statsmodels-2E4BF0) ![Method](https://img.shields.io/badge/Method-A%2FB%20testing-1F9D55) ![Players](https://img.shields.io/badge/Players-90%2C188-9AA3B2)
+
 A full experiment readout on a real mobile-game A/B test, written the way a product analyst would present it to a PM, followed by an experiment plan for my own App Store app, **Locab**.
 
 **Tools:** Python (pandas, SciPy, statsmodels), Jupyter.
@@ -41,3 +43,7 @@ jupyter notebook ab_test_readout.ipynb
 ## Data
 
 Cookie Cats A/B test data (90,189 players, 14-day window), originally published by Tactile Entertainment through DataCamp's public project; copy from a public GitHub mirror. Used here for learning and portfolio purposes.
+
+
+---
+[← Back to the portfolio](../README.md)

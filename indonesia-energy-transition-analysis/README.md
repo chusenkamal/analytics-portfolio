@@ -1,5 +1,7 @@
 # Can Indonesia hit its 2030 clean-power target? An energy-transition data check
 
+![Python](https://img.shields.io/badge/Python-pandas%20%7C%20matplotlib-2E4BF0) ![Theme](https://img.shields.io/badge/Theme-Green%20finance%20%7C%20ESG-1F9D55) ![Data](https://img.shields.io/badge/Data-Our%20World%20in%20Data-9AA3B2)
+
 Indonesia's JETP investment plan (CIPP, November 2023) targets **44% renewable electricity by 2030** and a **250 MtCO2** cap for on-grid power. This project uses open data to ask where Indonesia stands, what drives its emissions, and how large the gap is that green finance has to fill.
 
 **Tools:** Python (pandas, NumPy, matplotlib), Jupyter.
@@ -45,3 +47,7 @@ jupyter notebook energy_transition.ipynb
 - Our World in Data, [CO2 and greenhouse gas emissions](https://github.com/owid/co2-data) and [Energy](https://github.com/owid/energy-data) datasets (CC BY 4.0). Filtered copies for Indonesia and peers are in `data/`.
 - JETP CIPP targets: [Enerdata, 6 Nov 2023](https://www.enerdata.net/publications/daily-energy-news/indonesia-unveils-new-plan-more-ambitious-emission-and-renewable-targets.html); [BMZ JETP Indonesia factsheet](https://bmz.de/resource/blob/248482/factsheet-jetp-indonesia-en.pdf).
 - TKBI: [OJK press conference, 20 Feb 2024](https://keuanganberkelanjutan.ojk.go.id/keuanganberkelanjutan/en/newsmedia/detailpressconference/3373/indonesian-taxonomy-for-sustainable-finance); [OJK, TKBI version 2](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Taksonomi-untuk-Keuangan-Berkelanjutan-Indonesia-TKBI-Versi-2.aspx).
+
+
+---
+[← Back to the portfolio](../README.md)
