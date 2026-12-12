@@ -1,0 +1,7 @@
+previous_outcome,recency,customers,conversion_pct
+success,0-7 days,1127,66.5
+success,8-14 days,210,58.1
+failure,8-14 days,66,53.0
+failure,0-7 days,50,50.0
+failure,never contacted,4110,12.9
+nonexistent,never contacted,35563,8.8
